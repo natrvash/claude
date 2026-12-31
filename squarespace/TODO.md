@@ -54,7 +54,9 @@
 - [ ] 👤 **Search Console:** برای /recognition دکمه‌ی Request indexing رو بزن. بعد اسکرین‌شات از صفحه‌ی Sitemaps (وضعیت Success؟) و از Performance (کلیک‌های جست‌وجوهای «photo editing») بفرست.
 - [ ] 👤 **Bing Webmaster:** سایت‌مپ و ۵ تا صفحه‌ی اصلی رو ثبت کن. از Search Performance و AI Performance اسکرین‌شات بفرست.
 - [ ] 👤 **Bing Places:** پروفایل گوگل دبی رو ایمپورت کن.
-- [ ] 👤 **Apple Business Connect:** اختیاری.
+- [ ] 👤 **Apple Business Connect (فوری، دیگه اختیاری نیست):** ۳۱ دسامبر دیدیم که توی Apple Maps، کارت یه کسب‌وکار دیگه به اسم «NAT Interiors UAE» (طراح داخلی، Warsan، تلفن 056 431 9616) معرفی Natrvash رو از سایت ما نشون می‌ده. کارهایی که باید بکنی:
+  1. یه پروفایل Natrvash بساز (businessconnect.apple.com). مثل گوگل، بدون آدرس و با محدوده‌ی خدمت دبی و امارات.
+  2. روی کارت NAT Interiors از Report an Issue گزارش بده که این توضیح مال کسب‌وکار دیگه‌ایه.
 - [ ] 👤 **دامنه:** فقط آدرس ثبت‌کننده رو از استانبول به دبی تغییر بده.
 - [ ] 🤖 **AI Visibility:** گزارش Squarespace رو دوباره اجرا کنیم و با قبلی مقایسه کنیم. تاریخش ۲۶ نوامبر بود و هنوز انجام نشده.
 - [ ] 👤 **Portfolio:** به ۹۰ عکس گالری Portfolio که اسمشون اسم فایله، اسم پروژه رو بده (alt text).
